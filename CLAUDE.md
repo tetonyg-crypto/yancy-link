@@ -2,7 +2,7 @@
 
 ## Repo purpose
 
-yancygarcia.com. Static founder landing page. Positions Yancy Garcia as Founder, Brevmont Labs — not as a car salesperson. The timeline on this page is a strategic asset. It is the primary counterweight to any stale search-snippet that still positions Yancy as an automotive salesperson.
+yancygarcia.com. Static founder landing page. Positions Yancy Garcia as Founder @ Brevmont — sales systems, outbound acquisition, software, and AI sales tools. Not a freelance web designer. Not a website catalog. Brevmont Labs is secondary R&D. The timeline remains a strategic asset against stale salesperson search snippets.
 
 ## Stack
 

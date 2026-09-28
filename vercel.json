@@ -16,6 +16,11 @@
   ],
   "redirects": [
     {
+      "source": "/terms",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/inventory",
       "destination": "/",
       "permanent": true

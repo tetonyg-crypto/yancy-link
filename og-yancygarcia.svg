@@ -21,7 +21,7 @@
   <text x="80" y="340" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="132" fill="#F8F6F1" letter-spacing="-4">YANCY GARCIA</text>
 
   <!-- Subtitle -->
-  <text x="80" y="408" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="32" fill="#A8ADB3" letter-spacing="-0.5">Founder, Brevmont Labs</text>
+  <text x="80" y="408" font-family="Inter, system-ui, sans-serif" font-weight="500" font-size="32" fill="#A8ADB3" letter-spacing="-0.5">Founder, Brevmont</text>
 
   <!-- Yellow hairline -->
   <rect x="80" y="480" width="80" height="2" fill="#E8FF00"/>
