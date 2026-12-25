@@ -6,7 +6,7 @@
   <title>Yancy Garcia | The Open Lab, Livestream &amp; Projects</title>
   <meta name="description" content="Join The Open Lab, watch Yancy Garcia build live on Kick, book a free podcast interview with Social Automatic, or explore custom software and AI at Brevmont Labs.">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#040917">
+  <meta name="theme-color" content="#080808">
   <link rel="canonical" href="https://yancygarcia.com">
 
   <!-- Google Search Console verification -->
@@ -43,64 +43,83 @@
   "knowsLanguage": ["English", "Spanish"],
   "sameAs": [
     "https://www.linkedin.com/in/yancy-garcia-0212b921a/",
+    "https://www.youtube.com/@yancyngarcia",
     "https://brevmont.com"
   ]
 }
 </script>
   <link rel="icon" href="favicon.svg">
-  <link rel="stylesheet" href="links.css">
-  <link rel="stylesheet" href="motion.css">
-  <script type="module" src="motion.js"></script>
-  <script defer src="portrait.js"></script>
+  <link rel="stylesheet" href="hub.css">
+  <link rel="stylesheet" href="editorial.css">
+  <script type="module" src="hub.js"></script>
 </head>
-<body>
-  <canvas aria-hidden="true"></canvas>
-  <svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" fill="none"/></symbol>
-  </svg>
-  <main>
-    <header>
-      <div class="profile">
-        <button class="portrait" type="button" aria-label="Play profile video">
-          <video muted loop playsinline preload="none" poster="assets/yancy-information.jpg"
-                 data-src="assets/yancy-information.mp4" aria-hidden="true"></video>
-        </button>
-        <button class="sound" type="button" aria-label="Play with sound" aria-describedby="line">
-          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8">
-            <path d="M3 9h4l5-4v14l-5-4H3z" stroke-linejoin="round"/>
-            <path class="off" d="m16 10 5 5m0-5-5 5"/>
-            <path class="on" d="M16 9q3 3 0 6m3-9q6 6 0 12"/>
-          </svg>
-        </button>
-        <span hidden id="line">Information is free. Implementation is paid.</span>
-      </div>
+<body class="film editorial montage" id="top">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" fill="none"/></symbol>
+  <symbol id="discord" viewBox="0 0 24 24"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37A19.791 19.791 0 0 0 15.438 2.86a.074.074 0 0 0-.079.037c-.211.375-.445.865-.608 1.25a18.27 18.27 0 0 0-5.477 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.7 4.369a.07.07 0 0 0-.032.027C.533 9.079-.32 13.645.099 18.155a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.983 3.024.077.077 0 0 0 .084-.028 14.09 14.09 0 0 0 1.224-1.991.076.076 0 0 0-.041-.106 13.11 13.11 0 0 1-1.87-.892.076.076 0 0 1-.008-.127l.371-.292a.074.074 0 0 1 .077-.01c3.929 1.795 8.183 1.795 12.066 0a.074.074 0 0 1 .078.01l.372.292a.076.076 0 0 1-.007.127 12.3 12.3 0 0 1-1.871.892.077.077 0 0 0-.041.107 15.86 15.86 0 0 0 1.223 1.99.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 5.985-3.024.076.076 0 0 0 .03-.055c.5-5.215-.839-9.744-3.549-13.76a.062.062 0 0 0-.031-.028ZM8.02 15.39c-1.183 0-2.157-1.086-2.157-2.42s.954-2.42 2.157-2.42c1.212 0 2.175 1.096 2.156 2.42 0 1.334-.954 2.42-2.156 2.42Zm7.975 0c-1.183 0-2.156-1.086-2.156-2.42s.953-2.42 2.156-2.42c1.212 0 2.176 1.096 2.157 2.42 0 1.334-.945 2.42-2.157 2.42Z"/></svg></symbol>
+  <symbol id="kick" viewBox="0 0 24 24"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M1 1h8v5h3V3.5h2.5V1H23v8h-2.8v2.1h-2.7v2h2.7v2.3H23V23h-8.5v-2.7H12v-2.7H9V23H1z"/></svg></symbol>
+  <symbol id="instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.1"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.7"/></g><circle cx="18" cy="6" r="1.35"/></symbol>
+  <symbol id="tiktok" viewBox="0 0 24 24"><path d="M13.1 1h4a6.1 6.1 0 0 0 5 5.1v4.1a10 10 0 0 1-5-1.6v7.3a7.2 7.2 0 1 1-8.2-7.1v4.1a3.15 3.15 0 1 0 4.2 3Z"/></symbol>
+  <symbol id="linkedin" viewBox="0 0 24 24"><circle cx="4.1" cy="4" r="2.45"/><path d="M2 8h4.2v14H2zm7 0h4v1.9C15 6.4 22 6.1 22 13.5V22h-4.3v-7.4c0-4.1-4.5-3.9-4.5 0V22H9Z"/></symbol>
+  <symbol id="facebook" viewBox="0 0 24 24"><path d="M13.8 23v-9.9h3.3l.5-3.9h-3.8V6.7c0-1.1.3-1.9 1.9-1.9h2.1V1.3c-.4 0-1.6-.2-3-.2-3 0-5 1.8-5 5.1v3H6.4v3.9h3.4V23z"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M1 2h6.7l5.55 7.39L19.65 2H22l-7.67 8.84L23 22h-6.75l-6.1-8.02L3.2 22H.85l8.17-9.46ZM4.48 3.75 17.1 20.26h2.36L6.85 3.75Z"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M6 3v18l15-9Z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zm8 0h4v16h-4z"/></symbol>
+  <symbol id="wave" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.3" stroke-linecap="round" d="M2 10v4m5-7v10m5-14v18m5-14v10m5-7v4"/></symbol>
+</defs></svg>
+<main>
+  <header>
+    <video class="reel" muted playsinline loop preload="none" poster="media/poster.jpg" aria-hidden="true"></video>
+    <div class="controls">
+      <a href="https://kick.com/brevmont" class="status" target="_blank" rel="noopener"><i></i><span aria-live="polite">Watch on Kick</span><svg><use href="#out"/></svg></a>
+      <button id="toggle" aria-label="Play montage"><svg><use href="#play"/></svg></button>
+    </div>
+    <div class="identity">
       <h1>Yancy Garcia</h1>
-      <p>I build AI systems and teach you how.</p>
-    </header>
-    <nav aria-label="My links">
-      <a class="lab" href="https://discord.gg/U2kUjduTBx">
-        <span class="logo" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37A19.791 19.791 0 0 0 15.438 2.86a.074.074 0 0 0-.079.037c-.211.375-.445.865-.608 1.25a18.27 18.27 0 0 0-5.477 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.7 4.369a.07.07 0 0 0-.032.027C.533 9.079-.32 13.645.099 18.155a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.983 3.024.077.077 0 0 0 .084-.028 14.09 14.09 0 0 0 1.224-1.991.076.076 0 0 0-.041-.106 13.11 13.11 0 0 1-1.87-.892.076.076 0 0 1-.008-.127l.371-.292a.074.074 0 0 1 .077-.01c3.929 1.795 8.183 1.795 12.066 0a.074.074 0 0 1 .078.01l.372.292a.076.076 0 0 1-.007.127 12.3 12.3 0 0 1-1.871.892.077.077 0 0 0-.041.107 15.86 15.86 0 0 0 1.223 1.99.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 5.985-3.024.076.076 0 0 0 .03-.055c.5-5.215-.839-9.744-3.549-13.76a.062.062 0 0 0-.031-.028ZM8.02 15.39c-1.183 0-2.157-1.086-2.157-2.42s.954-2.42 2.157-2.42c1.212 0 2.175 1.096 2.156 2.42 0 1.334-.954 2.42-2.156 2.42Zm7.975 0c-1.183 0-2.156-1.086-2.156-2.42s.953-2.42 2.156-2.42c1.212 0 2.176 1.096 2.157 2.42 0 1.334-.945 2.42-2.157 2.42Z"/></svg>
-        </span>
-        <span><strong>Join The Open Lab</strong><small style="text-wrap:balance">Free AI tools, courses, prompts &amp; playbooks.</small></span>
-        <svg class="out" aria-hidden="true"><use href="#out"/></svg>
+      <a class="handle" href="https://www.instagram.com/yancycloses/" target="_blank" rel="noopener">@yancycloses</a>
+      <nav aria-label="Social profiles"></nav>
+    </div>
+  </header>
+  <div class="feed">
+    <section class="platforms" aria-label="Find me online"></section>
+    <section class="stories" aria-label="Films and conversations">
+      <a class="scene sleep" href="https://www.youtube.com/@yancyngarcia" aria-label="CAN’T SLEEP on YouTube" target="_blank" rel="noopener">
+        <img class="photo" src="media/IMG_1535.webp" alt="" loading="lazy">
+        <h2><img class="mark" src="media/cant-sleep-film.png" alt="CAN’T SLEEP"></h2>
+        <span class="title-offset" aria-hidden="true"></span>
       </a>
-      <a class="kick" href="https://kick.com/brevmont">
-        <span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#53fc18"><path d="M1 1h8v5h3V3.5h2.5V1H23v8h-2.8v2.1h-2.7v2h2.7v2.3H23V23h-8.5v-2.7H12v-2.7H9V23H1z"/></svg></span>
-        <span><strong>Watch my livestream</strong><small>Build with me on Kick</small></span>
-        <svg class="out" aria-hidden="true"><use href="#out"/></svg>
+      <div id="films" hidden></div>
+      <a class="scene lounge" href="https://cliplounge.brevmont.com/" target="_blank" rel="noopener">
+        <img class="photo" src="cuts/conversation.jpg" alt="" loading="lazy">
+        <div><h2>The Clip Lounge</h2><p>Interviews and an in-person club.</p></div>
+        <svg class="arrow"><use href="#out"/></svg>
       </a>
-      <a class="social" href="https://socialautomatic.io/">
-        <span class="logo"><img src="assets/sa-logo.png" alt=""></span>
-        <span><strong>Social Automatic</strong><small>Book a free podcast interview</small></span>
-        <svg class="out" aria-hidden="true"><use href="#out"/></svg>
+      <div id="interviews" hidden></div>
+    </section>
+    <section class="ventures" aria-label="My companies and community">
+      <a class="scene sa" href="https://socialautomatic.io/" target="_blank" rel="noopener">
+        <img class="photo" src="cuts/studio.jpg" alt="" loading="lazy">
+        <img class="logo" src="assets/sa-logo.png" alt="">
+        <div><h2>Social Automatic</h2><p>Podcast production and video editing.</p></div>
+        <svg class="arrow"><use href="#out"/></svg>
       </a>
-      <a class="brevmont" href="https://brevmontlabs.com/">
-        <span class="logo"><img src="assets/brevmont-labs-icon.png" alt=""></span>
-        <span><strong>Brevmont Labs</strong><small>Custom software and AI systems</small></span>
-        <svg class="out" aria-hidden="true"><use href="#out"/></svg>
+      <a class="scene labs" href="https://brevmontlabs.com/" target="_blank" rel="noopener">
+        <img class="photo" src="media/IMG_8604.webp" alt="" loading="lazy">
+        <img class="logo" src="assets/brevmont-labs-icon.png" alt="">
+        <div><h2>Brevmont Labs</h2><p>Custom software and AI systems.</p></div>
+        <svg class="arrow"><use href="#out"/></svg>
       </a>
-    </nav>
-  </main>
-</body>
-</html>
+      <a class="scene lab" href="https://discord.gg/U2kUjduTBx" target="_blank" rel="noopener">
+        <img class="photo" src="media/open-lab.jpg" alt="" loading="lazy">
+        <svg class="logo"><use href="#discord"/></svg>
+        <div><h2>Join The Open Lab</h2><p>Free AI tools, courses, prompts &amp; playbooks.</p></div>
+        <svg class="arrow"><use href="#out"/></svg>
+      </a>
+    </section>
+    <button id="voice"><svg><use href="#wave"/></svg><span>Information is free. Implementation is paid.</span><svg><use href="#play"/></svg></button>
+    <section class="gallery"><h2>Off camera</h2><div class="roll"></div></section>
+    <footer><span>© Yancy Garcia</span><a href="#top">Back to top ↑</a></footer>
+  </div>
+</main>
+<dialog aria-label="Media viewer"><button aria-label="Close" class="close">×</button><div class="stage"></div><div class="step"><button aria-label="Previous photo">←</button><button aria-label="Next photo">→</button></div></dialog>
+</body></html>

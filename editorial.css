@@ -1,0 +1,126 @@
+/* Filmstrip • photographic edition */
+.editorial{background:#050505;--gap:4px}
+.editorial header{background:#050505;aspect-ratio:4/5}
+.editorial .feed,.editorial header{container-type:inline-size}
+.editorial .reel,.editorial .photo,.editorial .roll img{filter:none}
+.editorial:not(.montage) .reel{opacity:0;transition:opacity .28s;z-index:-1}
+.editorial.running .reel{opacity:1}
+.editorial header:after{z-index:0}
+.editorial .controls,.editorial .identity{z-index:1}
+.editorial.running #toggle{font-size:24px;font-weight:400}
+@media(prefers-reduced-motion:reduce){.editorial:not(.montage) .reel{transition:none}}
+.cover-photo{position:absolute;inset:0;width:100%;height:92%;object-fit:cover;object-position:54% 48%;z-index:-2}
+.editorial header:after{background:linear-gradient(180deg,#0005,transparent 21%,transparent 61%,#05050542 70%,#050505 92%)}
+.editorial.montage header:after,.editorial.running header:after{background:linear-gradient(#0004,transparent 22%,transparent 50%,#050505a8 95%)}
+.editorial .identity{padding:0 6% 4%}
+.editorial h1{font-size:16.95cqw;letter-spacing:-.025em;line-height:1.1}
+.editorial nav{margin-top:2.5cqw;gap:clamp(5px,1.6cqw,18px)}
+.editorial nav a{width:clamp(38px,9.6cqw,47px)}
+.editorial .platforms{
+ display:grid;grid-template-columns:44fr 28fr 28fr;grid-template-rows:54fr 46fr;
+ aspect-ratio:1.32;margin-top:var(--gap)
+}
+.editorial .platforms .scene{align-items:flex-start;justify-content:flex-end;aspect-ratio:auto;text-align:left;padding:clamp(10px,3cqw,26px);min-width:0}
+.editorial .instagram{grid-row:1/3;grid-column:1}
+.editorial .kick{grid-column:2/4;grid-row:1}
+.editorial .tiktok{grid-column:2;grid-row:2}
+.editorial .x{grid-column:3;grid-row:2}
+.editorial .instagram .photo{object-position:50% 48%}
+.editorial .kick .photo{object-position:center 46%}
+.editorial .tiktok .photo{filter:saturate(.58) brightness(1.28);object-position:50% 32%}
+.editorial .x .photo{object-position:48% 36%;filter:saturate(.74)}
+.editorial .platforms svg:first-of-type,.editorial .platforms svg:last-child{
+ top:3cqw;left:3cqw;width:clamp(17px,4.3cqw,29px);height:clamp(17px,4.3cqw,29px);
+ filter:drop-shadow(0 1px 4px #0006)
+}
+.editorial .platforms svg:last-child{left:auto;right:2.7cqw;width:clamp(14px,3.65cqw,25px)}
+.editorial .platforms strong{font-size:clamp(16px,4.5cqw,34px);line-height:1.03;letter-spacing:-.04em}
+.editorial .tiktok strong,.editorial .x strong{font-size:clamp(15px,3.7cqw,27px)}
+.editorial .platforms .scene:after{background:linear-gradient(#0005,transparent 36%,transparent 48%,#000b)}
+.editorial .stories .sleep{aspect-ratio:1.85;align-items:flex-start;justify-content:center;padding-left:5%}
+.editorial .sleep .photo,.editorial .labs .photo{
+ width:123%;left:-11.5%;object-position:center 48%;filter:saturate(.83)
+}
+.editorial .sleep:after{background:linear-gradient(90deg,#03070b9e,transparent 78%),linear-gradient(transparent 58%,#0006)}
+.editorial .sleep h2{width:58%;margin-top:9%}
+.editorial .sleep .title-offset{font-size:clamp(10px,2.7cqw,18px);margin-top:1.6cqw}
+.editorial .sleep .title-offset::before{content:'\00a0'}
+.editorial a.scene.sleep:hover .photo{transform:none;filter:saturate(.83)}
+.editorial .scene h2,.editorial .ventures .scene h2{font-size:clamp(26px,6.4cqw,56px);letter-spacing:-.012em}
+.editorial .scene div p{font-size:clamp(12px,3cqw,19px);color:white}
+.editorial .lounge,.editorial .ventures .scene{aspect-ratio:1.95;padding:5%}
+.editorial .lounge .photo{filter:saturate(.82);object-position:100% 55%}
+.editorial .ventures{grid-template-columns:1fr 1fr}
+.editorial .ventures .scene:not(.lab){aspect-ratio:4/5;padding:4cqw;justify-content:flex-end}
+.editorial .ventures .scene:not(.lab) h2{font-size:clamp(22px,5.7cqw,48px);max-width:5.7em}
+.editorial .ventures .scene:not(.lab) p{min-height:2.5em;max-width:16em}
+.editorial .logo{width:clamp(25px,6cqw,40px);height:clamp(25px,6cqw,40px);top:4cqw;left:4cqw;filter:none}
+.editorial .sa .photo{width:100%;left:0;height:74%;object-position:44% 20%}
+.editorial .ventures .sa:after{background:linear-gradient(#0004,transparent 27%,#14141436 38%,#111 74%)}
+.editorial .labs .photo{object-position:50% center;height:95%;width:100%;left:0}
+.editorial .ventures .labs:after{background:linear-gradient(#0004,transparent 29%,#0006 50%,#111 96%)}
+.editorial .lab .photo{filter:saturate(.71)}
+.editorial .arrow{right:4cqw;top:4cqw;width:clamp(19px,4cqw,26px)}
+.editorial .gallery h2{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+.editorial .gallery{margin:0}
+.montage .tiktok[data-choice] .photo,.montage .x[data-choice] .photo{filter:saturate(.87)}
+.montage .tiktok[data-choice=flash] .photo{filter:saturate(.6) brightness(1.26)}
+.montage .lounge .photo,.montage .lab .photo,.montage .sa .photo{inset:0;width:100%;height:100%;object-fit:cover}
+.montage .lounge .photo{filter:saturate(.88)}
+.montage .lounge:not([data-choice=roundtable])::after{background:linear-gradient(transparent 30%,#0003 46%,#040404e0)}
+.montage .lab::after{background:linear-gradient(transparent 27%,#0002 40%,#080808e0)}
+.montage .ventures .sa::after{background:linear-gradient(#0003,transparent 30%,#0003 44%,#030303e3 99%)}
+.editorial .roll{margin:0;grid-template-columns:repeat(5,minmax(0,1fr))}
+.editorial .roll button{position:relative;isolation:isolate}
+.editorial .roll button:first-child{grid-column:span 3;aspect-ratio:auto}
+.editorial .roll button:nth-child(2){grid-column:span 2;aspect-ratio:4/5}
+.editorial .roll button:nth-child(-n+2) img{position:absolute;inset:0}
+.editorial .roll button:nth-child(-n+2):after{position:absolute;inset:0;content:"";background:linear-gradient(transparent 45%,#000b)}
+.editorial .roll strong{position:absolute;bottom:4cqw;left:4cqw;font-size:clamp(17px,4cqw,32px);z-index:1;letter-spacing:-.04em}
+.editorial .roll svg{position:absolute;right:3cqw;top:3cqw;width:18px;filter:drop-shadow(0 1px 4px #0006)}
+@media(min-width:800px){
+ .editorial main{grid-template-columns:49% 1fr;gap:var(--gap)}
+ .editorial header{width:100%;height:100svh;aspect-ratio:auto}
+ .editorial .identity{padding-bottom:clamp(20px,4svh,60px)}
+ .editorial h1{font-size:min(16.95cqw,14svh)}
+ .editorial .cover-photo{height:90%;object-position:53% 54%}
+ .editorial header:after{background:linear-gradient(#0005,transparent 19%,transparent 59%,#05050550 72%,#050505 90%)}
+ .editorial .platforms{margin-top:0}
+}
+@media(min-width:557px) and (max-aspect-ratio:1/1){
+ .editorial main{display:block;max-width:960px}
+ .editorial header{position:relative;height:auto;aspect-ratio:1.04}
+ .editorial .identity{padding-bottom:4cqw}
+ .editorial h1{font-size:15.5cqw}
+ .editorial .cover-photo{object-position:52% 50%}
+ .editorial .platforms{margin-top:var(--gap)}
+}
+@media(min-aspect-ratio:2/1) and (min-width:800px){
+ .editorial .cover-photo{object-position:51% 39%}
+ .editorial .identity{padding-bottom:2vh}
+ .editorial h1{font-size:11vh}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .editorial a.scene:hover .photo,.editorial .roll button:hover img{transform:scale(1.047)}
+ .editorial .scene svg:last-child{transition:translate .34s}
+ .editorial .scene:hover svg:last-child{translate:2px -2px}
+}
+
+/* Phones (iPhone first): 4:5 video hero so the cards show under it, 44pt touch targets, safe areas */
+@media(max-width:556px){
+ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+ .editorial .controls{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+ .editorial .controls>*{height:44px;-webkit-backdrop-filter:blur(14px)}
+ .editorial #toggle{width:44px}
+ .editorial nav{gap:4px;margin-left:-8px}
+ .editorial nav a{width:min(44px,calc((88cqw - 16px)/7))}
+ .editorial footer{padding-bottom:calc(22px + env(safe-area-inset-bottom))}
+ .editorial footer a{display:inline-flex;align-items:center;min-height:44px}
+}
+/* Touch screens wider than a phone (sideways phones, iPads): the same 44pt targets */
+@media(pointer:coarse){
+ .editorial .controls>*{height:44px}
+ .editorial #toggle{width:44px}
+ .editorial footer a{display:inline-flex;align-items:center;min-height:44px}
+}
+@media(pointer:coarse) and (min-width:557px){.editorial nav a{min-width:44px}}
