@@ -22,7 +22,7 @@ if(editorial){
   $('.labs .photo').src='media/IMG_8604.webp';
   if(!montage)$('.sa .photo').src='media/session.jpg';
   $('.gallery h2').textContent='Off camera';
-  $('.lounge p').textContent='Interviews and an in-person club.';
+  $('.lounge p').textContent='Monthly in-person podcast club.';
   $('.lab p').textContent='Free AI tools, courses, prompts & playbooks.';
 }
 const profiles = [

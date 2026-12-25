@@ -12,6 +12,7 @@ export const sets={
    ['Black tee','p8907','46% 40%'],
    ['At the wheel','drive','48% 36%','original']],
  lounge:['The Clip Lounge',
+   ['Montage','lounge','50% 50%','loop'],
    ['In conversation','conversation','50% 50%'],
    ['The reaction','smile','50% 50%'],
    ['Wide shot','roundtable','50% 58%']],
