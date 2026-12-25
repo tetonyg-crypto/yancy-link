@@ -107,6 +107,14 @@
  .editorial .scene:hover svg:last-child{translate:2px -2px}
 }
 
+/* Section label and the full-width online school card */
+.editorial .label{font:400 clamp(17px,4.6cqw,34px)/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;padding:6cqw 5% 2.4cqw}
+.editorial .ventures .scene.school{grid-column:1/-1;aspect-ratio:1.95;padding:5%;min-height:0;justify-content:flex-end}
+.editorial .ventures .scene.school h2{font-size:clamp(26px,6.4cqw,56px);max-width:6.2em}
+.editorial .ventures .scene.school p{min-height:0;max-width:15em}
+.editorial .school .photo{inset:0;width:100%;height:100%;left:0;object-fit:cover;object-position:60% 30%;filter:saturate(.85)}
+.editorial .ventures .school::after{background:linear-gradient(transparent 27%,#0003 42%,#080808e6)}
+
 /* Phones (iPhone first): 4:5 video hero so the cards show under it, 44pt touch targets, safe areas */
 @media(max-width:556px){
  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}

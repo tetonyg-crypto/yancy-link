@@ -19,6 +19,8 @@ export const sets={
  sa:['Social Automatic',
    ['Studio reel','studio','50% 50%','loop'],
    ['Social edits','social','50% 50%','loop']],
+ school:['Online school',
+   ['Talking','school','50% 50%','loop']],
  lab:['The Open Lab',
    ['The lab','open-lab','52% 55%','original'],
    ['At the desk','B03','50% 52%'],
