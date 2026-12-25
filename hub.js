@@ -165,14 +165,6 @@ function show(el,photos=false){
 modal.onclose=()=>{stage.replaceChildren();sync()};
 $('.close').onclick=()=>modal.close();
 modal.onclick=e=>{if(e.target===modal)modal.close()};
-$('#voice').onclick=()=>{
-  const video=document.createElement('video');
-  Object.assign(video,{src:'assets/yancy-information.mp4',controls:true,playsInline:true});
-  video.setAttribute('aria-label',$('#voice').textContent);
-  show(video);
-  video.play().catch(()=>{});
-};
-
 const gallery=[
   ['../founder-yancy.webp','With my dog by the truck'],
   ['car.jpg','Under the overpass'],

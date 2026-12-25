@@ -61,8 +61,7 @@ nav svg{width:52%;height:52%}
 .cover .ventures .scene:not(.lab) p{min-height:2.7em}
 .cover .instagram .photo{object-position:50% 44%}
 .lab{grid-column:1/-1}.lab .photo{object-position:55% 38%}
-#voice,footer,.stories button{width:100%;display:flex;align-items:center;gap:13px;padding:22px 0;border-bottom:1px solid #333;font-size:clamp(13px,3.75vw,17px);text-align:left;letter-spacing:-.025em}
-#voice svg:last-child{width:15px;margin-left:auto}
+footer,.stories button{width:100%;display:flex;align-items:center;gap:13px;padding:22px 0;border-bottom:1px solid #333;font-size:clamp(13px,3.75vw,17px);text-align:left;letter-spacing:-.025em}
 .gallery{margin:32px 0 16px}
 .roll{margin-top:16px;grid-template-columns:repeat(3,1fr)}
 .roll button{overflow:hidden;border-radius:calc(var(--curve) * .74);aspect-ratio:4/5}
@@ -115,7 +114,7 @@ body:has(dialog[open]){overflow:hidden}
   .live .status i{animation:signal 2.4s ease-out infinite}
   @keyframes signal{60%,100%{box-shadow:0 0 0 8px transparent}}
 }
-.film #voice,.film footer,.film .gallery h2{padding-inline:5%}
+.film footer,.film .gallery h2{padding-inline:5%}
 @media(min-width:800px){
  .film main{max-width:none;display:grid;grid-template-columns:49% 1fr;gap:3px}
  .film header{position:sticky;height:100svh;top:0;aspect-ratio:auto}
@@ -136,6 +135,6 @@ body:has(dialog[open]){overflow:hidden}
  nav a:hover{transform:translateY(-3px)}
  .controls>*:hover{background:#131313}
  .scene[href]:hover .photo,.roll button:hover img{transform:scale(1.045);filter:saturate(.92)}
- #voice:hover,.handle:hover{color:#fff;text-decoration:underline}
+ .handle:hover{color:#fff;text-decoration:underline}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important;transform:none!important}}
