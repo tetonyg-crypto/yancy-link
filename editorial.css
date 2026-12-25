@@ -46,6 +46,7 @@
 .editorial .sleep .title-offset{font-size:clamp(10px,2.7cqw,18px);margin-top:1.6cqw}
 .editorial .sleep .title-offset::before{content:'\00a0'}
 .editorial a.scene.sleep:hover .photo{transform:none;filter:saturate(.83)}
+.editorial .sleep .channel{position:absolute;left:5%;bottom:4cqw;font-size:clamp(16px,4.5cqw,34px);line-height:1.03;letter-spacing:-.04em;text-shadow:0 1px 8px #0009}
 .editorial .scene h2,.editorial .ventures .scene h2{font-size:clamp(26px,6.4cqw,56px);letter-spacing:-.012em}
 .editorial .scene div p{font-size:clamp(12px,3cqw,19px);color:white}
 .editorial .lounge,.editorial .ventures .scene{aspect-ratio:1.95;padding:5%}
